@@ -1,0 +1,12 @@
+id = "flutter"
+name = "Flutter"
+description = "Flutter support"
+version = "0.0.1"
+schema_version = 1
+authors = [
+    "Kamil Foatov <xdkomel@gmail.com>",
+]
+repository = "https://github.com/zed-extensions/flutter"
+
+[debug_adapters.Flutter]
+schema_path = "debug_adapter_schemas/flutter.json"

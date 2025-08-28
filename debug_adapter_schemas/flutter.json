@@ -1,0 +1,27 @@
+{
+  "type": "object",
+  "properties": {
+    "request": {
+      "type": "string",
+      "description": "Can be either launch or attach"
+    },
+    "args": {
+      "type": "array",
+      "description": "Arguments to be passed to the Dart script being run",
+      "items": {
+        "type": "string"
+      },
+      "default": []
+    },
+    "cwd": {
+      "type": "string",
+      "description": "Directory to execute the program in",
+      "default": "${ZED_WORKTREE_ROOT}"
+    },
+    "env": {
+      "type": "object",
+      "description": "Additional environment variables to pass to the debugging (and debugged) process",
+      "default": {}
+    }
+  }
+}
